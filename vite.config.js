@@ -7,4 +7,5 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  base: 'https://oscar-dev91.github.io/evidencia-t-cnica-sobre-redes-e-infraestructura/',
 });
